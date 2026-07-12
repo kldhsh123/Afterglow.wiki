@@ -70,7 +70,7 @@ docker compose exec backend bash
 
 ### 前端怎么办
 
-镜像里**只有后端**。前端按[快速开始](https://github.com/kldhsh123/Afterglow/wiki/Getting-Started#启动前端可选)运行 `pnpm dev`，
+镜像里**只有后端**。前端按[快速开始](https://github.com/kldhsh123/Afterglow/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#启动前端可选)运行 `pnpm dev`，
 或自行用 Nginx 托管 `frontend/dist`。后端容器对外暴露 8000，前端请求发送到该端口。
 
 ### 与源码部署互操作

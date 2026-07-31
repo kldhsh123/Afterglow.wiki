@@ -20,6 +20,7 @@
 
 **原理与参考**
 
+* [高级与实验功能](https://github.com/kldhsh123/Afterglow/wiki/%E9%AB%98%E7%BA%A7%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%8A%9F%E8%83%BD)
 * [整体架构](https://github.com/kldhsh123/Afterglow/wiki/%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84)
 * [后端 API](https://github.com/kldhsh123/Afterglow/wiki/%E5%90%8E%E7%AB%AFAPI%E6%96%87%E6%A1%A3)
 

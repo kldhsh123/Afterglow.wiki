@@ -97,7 +97,7 @@ Discord's official personal-data package is a different format and does not incl
 
 ## Verify and import
 
-Check that both sides, the expected date range and original IDs are present. Use the [configuration editor](https://github.com/kldhsh123/Afterglow/wiki/EN-config-editor) or setup wizard to configure model services and identities, then follow [Importing chats](https://github.com/kldhsh123/Afterglow/wiki/EN-importing).
+Check that both sides, the expected date range and original IDs are present. Use the backend [configuration UI and setup wizard](https://github.com/kldhsh123/Afterglow/wiki/EN-quickstart) to configure model services and identities, then follow [Importing chats](https://github.com/kldhsh123/Afterglow/wiki/EN-importing).
 
 ```bash
 cd backend

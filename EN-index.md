@@ -10,7 +10,6 @@ Afterglow is a locally hosted AI companion. It builds retrievable memories and a
 
 - [Quick start](https://github.com/kldhsh123/Afterglow/wiki/EN-quickstart): setup wizard, running from source, frontend and client integration
 - [Configuration](https://github.com/kldhsh123/Afterglow/wiki/EN-configuration): required settings, model roles, authentication and offline use
-- [Configuration editor](https://github.com/kldhsh123/Afterglow/wiki/EN-config-editor): generate a .env file locally in your browser
 - [Environment variables](https://github.com/kldhsh123/Afterglow/wiki/EN-environment): `.env` fields, defaults, dependencies and security constraints
 - [Docker deployment](https://github.com/kldhsh123/Afterglow/wiki/EN-docker): containers, mounts and routine operations
 - [FAQ](https://github.com/kldhsh123/Afterglow/wiki/EN-faq)
@@ -24,9 +23,13 @@ Afterglow is a locally hosted AI companion. It builds retrievable memories and a
 - [Afterglow Chat v1 format](https://github.com/kldhsh123/Afterglow/wiki/EN-chat-format)
 - [Persona templates](https://github.com/kldhsh123/Afterglow/wiki/EN-persona-templates)
 
+## Advanced use
+
+- [Configuration editor](https://github.com/kldhsh123/Afterglow/wiki/EN-config-editor): for advanced users who need to generate or edit a `.env` file offline
+- [Advanced and experimental features](https://github.com/kldhsh123/Afterglow/wiki/EN-advanced): chat analysis, historical images and proactive messages
+
 ## Reference
 
-- [Advanced and experimental features](https://github.com/kldhsh123/Afterglow/wiki/EN-advanced): chat analysis, historical images and proactive messages
 - [Architecture](https://github.com/kldhsh123/Afterglow/wiki/EN-architecture)
 - [Backend API](https://github.com/kldhsh123/Afterglow/wiki/EN-api)
 - [Development](https://github.com/kldhsh123/Afterglow/wiki/EN-development)

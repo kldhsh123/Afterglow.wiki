@@ -10,6 +10,7 @@ Afterglow（续温）是一个本地运行的 AI 朋友系统。它从真实历�
 ## 开始使用
 
 - [快速开始](https://github.com/kldhsh123/Afterglow/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)：配置向导、源码启动、前端与客户端接入
+- [Windows 桌面版](https://github.com/kldhsh123/Afterglow/wiki/Windows%E6%A1%8C%E9%9D%A2%E7%89%88)：自带原版核心与便携 Python 的 Afterglow Desktop，提供统一操作界面
 - [配置参考](https://github.com/kldhsh123/Afterglow/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E8%80%83)：必填配置、模型角色、鉴权与离线运行
 - [后端环境变量](https://github.com/kldhsh123/Afterglow/wiki/%E5%90%8E%E7%AB%AF%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)：全部 `.env` 字段、默认值、联动和安全约束
 - [Docker 部署](https://github.com/kldhsh123/Afterglow/wiki/Docker%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4)：容器启动、目录挂载与日常运维

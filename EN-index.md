@@ -9,6 +9,7 @@ Afterglow is a locally hosted AI companion. It builds retrievable memories and a
 ## Getting started
 
 - [Quick start](https://github.com/kldhsh123/Afterglow/wiki/EN-quickstart): setup wizard, running from source, frontend and client integration
+- [Windows desktop](https://github.com/kldhsh123/Afterglow/wiki/EN-desktop): Afterglow Desktop with the original core, portable Python and a unified interface
 - [Configuration](https://github.com/kldhsh123/Afterglow/wiki/EN-configuration): required settings, model roles, authentication and offline use
 - [Environment variables](https://github.com/kldhsh123/Afterglow/wiki/EN-environment): `.env` fields, defaults, dependencies and security constraints
 - [Docker deployment](https://github.com/kldhsh123/Afterglow/wiki/EN-docker): containers, mounts and routine operations
